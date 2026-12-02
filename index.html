@@ -112,37 +112,12 @@
   .data-table tfoot td{border-top:1px solid var(--line-strong);font-weight:650;background:var(--surface-2)}
   .note{font-size:.85rem;color:var(--muted);margin-top:12px}
 
-  /* ---------- Code ---------- */
-  .code-card{margin-top:22px;background:#101a17;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-  @media (prefers-color-scheme: dark){ .code-card{background:#0a100e;border:1px solid var(--line)} }
-  .code-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.09)}
-  .code-head .fname{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:#a9c6bd}
-  .copy-btn{border:1px solid rgba(255,255,255,.22);background:transparent;color:#e7efec;font:inherit;font-size:.82rem;font-weight:600;
-    padding:6px 14px;border-radius:8px;cursor:pointer;min-height:2.25rem}
-  .copy-btn:hover{background:rgba(255,255,255,.08)}
-  pre{margin:0;padding:18px;overflow-x:auto;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.8rem;line-height:1.65;color:#d7e5e0}
-  pre .cm{color:#7d968d} pre .kw{color:#7adbc6} pre .st{color:#f0c987} pre .fn{color:#9fd8ef}
-
-  /* ---------- Tools / defence ---------- */
-  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;align-items:start}
-  .tool-list{list-style:none;margin:14px 0 0;padding:0}
-  .tool-list li{padding:11px 0;border-top:1px solid var(--line);font-size:.92rem}
-  .tool-list li:first-child{border-top:0;padding-top:2px}
-  .tool-list b{font-weight:650}
-  .tool-list span{color:var(--muted);display:block;font-size:.86rem;margin-top:2px}
-  blockquote{margin:14px 0 0;padding:16px 18px;background:var(--teal-soft);border-radius:10px;font-family:"Spectral",Georgia,serif;
-    font-size:1.05rem;line-height:1.55;font-style:italic}
-  blockquote + p{font-size:.85rem;color:var(--muted);margin-top:10px}
-  .qa{margin-top:6px}
-  .qa dt{font-weight:650;font-size:.94rem;margin-top:16px}
-  .qa dd{margin:4px 0 0;color:var(--muted);font-size:.92rem}
-
   footer{margin-top:48px;border-top:1px solid var(--line);padding:22px 0 40px;font-size:.85rem;color:var(--muted)}
   footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
 
   @media (max-width:820px){
     .stats{grid-template-columns:1fr 1fr}
-    .chart-grid,.two-col{grid-template-columns:1fr}
+    .chart-grid{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
   }
   @media (max-width:640px){
@@ -157,7 +132,6 @@
     .data-table th,.data-table td{padding:9px 10px;font-size:.82rem}
     .data-table td.mono{font-size:.76rem}
     .mini-table th,.mini-table td{padding:7px 6px;font-size:.82rem}
-    pre{white-space:pre-wrap;word-break:break-word}
   }
   @media (max-width:520px){
     .steps{grid-template-columns:1fr}
@@ -167,7 +141,6 @@
   }
   @media print{
     body{background:#fff}
-    .copy-btn{display:none}
     .card,.stat,.step,.table-wrap{box-shadow:none}
   }
 </style>
@@ -346,92 +319,6 @@
     <p class="note">The dataset is a worked example modelled on the electricity records described in the SIWES report — it demonstrates the full workflow: cleaning, transformation, analysis and modelling.</p>
   </section>
 
-  <!-- ================= CODE ================= -->
-  <section aria-labelledby="code-h">
-    <div class="sec-head">
-      <h2 id="code-h">The program</h2>
-      <p><span class="mono">electricity_analysis.py</span> — runs the whole pipeline in one go and saves the three charts. Run it with <span class="mono">venv/bin/python electricity_analysis.py</span> from the <span class="mono">siwes-defence-project</span> folder.</p>
-    </div>
-    <div class="code-card">
-      <div class="code-head">
-        <span class="fname">electricity_analysis.py — core of the pipeline</span>
-        <button type="button" class="copy-btn" id="copy-btn">Copy code</button>
-      </div>
-<pre id="code-block"><span class="cm"># Electricity Consumption Analysis — 906 raw records, 900 clean</span>
-<span class="kw">import</span> numpy <span class="kw">as</span> np
-<span class="kw">import</span> pandas <span class="kw">as</span> pd
-<span class="kw">import</span> matplotlib.pyplot <span class="kw">as</span> plt
-<span class="kw">from</span> sklearn.linear_model <span class="kw">import</span> LinearRegression
-<span class="kw">from</span> sklearn.tree <span class="kw">import</span> DecisionTreeClassifier
-<span class="kw">from</span> sklearn.cluster <span class="kw">import</span> KMeans
-<span class="kw">from</span> sklearn.decomposition <span class="kw">import</span> PCA
-<span class="kw">from</span> sklearn.model_selection <span class="kw">import</span> train_test_split
-<span class="kw">from</span> sklearn.metrics <span class="kw">import</span> mean_absolute_error, accuracy_score
-
-<span class="cm"># 1 — Load: 906 raw records</span>
-df = pd.<span class="fn">read_csv</span>(<span class="st">"data/electricity_consumption.csv"</span>)
-
-<span class="cm"># 2 — Clean: two date formats parsed explicitly, duplicates dropped,</span>
-<span class="cm">#     missing units filled with each equipment group's median</span>
-df[<span class="st">"date"</span>] = pd.<span class="fn">to_datetime</span>(df[<span class="st">"date"</span>], format=<span class="st">"%Y-%m-%d"</span>, errors=<span class="st">"coerce"</span>).<span class="fn">fillna</span>(
-    pd.<span class="fn">to_datetime</span>(df[<span class="st">"date"</span>], format=<span class="st">"%d/%m/%Y"</span>, errors=<span class="st">"coerce"</span>))
-df = df.<span class="fn">drop_duplicates</span>()
-df[<span class="st">"units_kwh"</span>] = df[<span class="st">"units_kwh"</span>].<span class="fn">fillna</span>(
-    df.<span class="fn">groupby</span>(<span class="st">"equipment"</span>)[<span class="st">"units_kwh"</span>].<span class="fn">transform</span>(<span class="st">"median"</span>))
-df = df[df[<span class="st">"units_kwh"</span>] &gt; 0]          <span class="cm"># -&gt; 900 clean records</span>
-
-<span class="cm"># 3 — Summarise: monthly totals and per-equipment statistics</span>
-monthly = df.<span class="fn">groupby</span>(df[<span class="st">"date"</span>].dt.to_period(<span class="st">"M"</span>))[<span class="st">"units_kwh"</span>].<span class="fn">sum</span>()
-summary = df.<span class="fn">groupby</span>(<span class="st">"equipment"</span>)[<span class="st">"units_kwh"</span>].<span class="fn">agg</span>([<span class="st">"mean"</span>, <span class="st">"median"</span>, <span class="st">"std"</span>, <span class="st">"count"</span>])
-
-<span class="cm"># 4 — Regression: predict consumption (MAE 5.37 kWh)</span>
-X = pd.<span class="fn">get_dummies</span>(df[[<span class="st">"temperature_c"</span>, <span class="st">"equipment"</span>]], columns=[<span class="st">"equipment"</span>], drop_first=<span class="kw">True</span>)
-y = df[<span class="st">"units_kwh"</span>]
-X_train, X_test, y_train, y_test = <span class="fn">train_test_split</span>(X, y, test_size=0.2, random_state=42)
-reg = <span class="fn">LinearRegression</span>().<span class="fn">fit</span>(X_train, y_train)
-mae = <span class="fn">mean_absolute_error</span>(y_test, reg.<span class="fn">predict</span>(X_test))
-
-<span class="cm"># 5 — Classification: high-demand = above the median (accuracy 0.883)</span>
-df[<span class="st">"high_demand"</span>] = (df[<span class="st">"units_kwh"</span>] &gt; df[<span class="st">"units_kwh"</span>].<span class="fn">median</span>()).<span class="fn">astype</span>(int)
-tree = <span class="fn">DecisionTreeClassifier</span>(max_depth=4, random_state=42).<span class="fn">fit</span>(Xc_train, yc_train)
-acc = <span class="fn">accuracy_score</span>(yc_test, tree.<span class="fn">predict</span>(Xc_test))
-
-<span class="cm"># 6 — Clustering: K-Means k=3, viewed through PCA (420 / 257 / 223)</span>
-features = df[[<span class="st">"units_kwh"</span>, <span class="st">"temperature_c"</span>]].values
-kmeans = <span class="fn">KMeans</span>(n_clusters=3, n_init=10, random_state=42).<span class="fn">fit</span>(features)
-pca = <span class="fn">PCA</span>(n_components=2).<span class="fn">fit_transform</span>(features)</pre>
-    </div>
-  </section>
-
-  <!-- ================= TOOLS + DEFENCE ================= -->
-  <section aria-labelledby="tools-h">
-    <div class="two-col">
-      <div class="card">
-        <h3 id="tools-h">Tools from the training</h3>
-        <ul class="tool-list">
-          <li><b>Python — Pandas &amp; NumPy</b><span>Organising, cleaning and transforming tabular data; numerical calculations and array operations.</span></li>
-          <li><b>Python — Matplotlib</b><span>Charts and graphs that show trends, such as the monthly totals and the equipment comparison.</span></li>
-          <li><b>Python — scikit-learn</b><span>Preprocessing, regression, classification and clustering, evaluated with MAE, accuracy, precision, recall and F1.</span></li>
-          <li><b>EViews</b><span>Time-series analysis, regression modelling, forecasting and statistical testing on historical data.</span></li>
-          <li><b>MATLAB</b><span>Matrix operations, numerical modelling, visualisation and algorithm development.</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>If the panel asks</h3>
-        <blockquote>“I built a small analysis on electricity consumption records. I cleaned the data, summarised it, then used regression to predict consumption, a decision tree to classify high-demand days, and K-Means to group similar days.”</blockquote>
-        <p>One sentence that covers the whole project — data, method and models.</p>
-        <dl class="qa">
-          <dt>Which equipment uses the most electricity?</dt>
-          <dd>The Generator — 17,476.3 kWh over the six months, 31.5% of the total and a mean of 97.63 kWh a day, ahead of the Air Conditioner at 13,152.6 kWh (23.7%).</dd>
-          <dt>What did the cleaning step actually fix?</dt>
-          <dd>Dates recorded in two different formats, duplicated rows, missing unit readings — filled with each equipment group's median — and non-positive readings. 906 raw records became 900 clean ones.</dd>
-          <dt>What is the difference between the tree and K-Means?</dt>
-          <dd>The tree is supervised — it learns from records already labelled high-demand (above the median). K-Means is unsupervised — it finds the three groups on its own, with no labels given.</dd>
-        </dl>
-      </div>
-    </div>
-  </section>
-
   <footer>
     <div class="wrap" style="padding:0">
       <span>Electricity Consumption Analysis — SIWES project, Olisa Power Tech, Nnewi</span>
@@ -440,25 +327,5 @@ pca = <span class="fn">PCA</span>(n_components=2).<span class="fn">fit_transform
   </footer>
 </div>
 
-<script>
-(function(){
-  "use strict";
-  var copyBtn = document.getElementById('copy-btn');
-  copyBtn.addEventListener('click', function(){
-    var code = document.getElementById('code-block').innerText;
-    function done(){ copyBtn.textContent = 'Copied ✓'; setTimeout(function(){ copyBtn.textContent = 'Copy code'; }, 2000); }
-    if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(code).then(done, function(){ fallback(); });
-    } else { fallback(); }
-    function fallback(){
-      var ta = document.createElement('textarea');
-      ta.value = code; ta.style.position = 'fixed'; ta.style.opacity = '0';
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); done(); } catch(e){ copyBtn.textContent = 'Select the code to copy'; }
-      document.body.removeChild(ta);
-    }
-  });
-})();
-</script>
 </body>
 </html>
