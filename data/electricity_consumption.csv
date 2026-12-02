@@ -1,0 +1,907 @@
+date,equipment,units_kwh,temperature_c
+01/01/2026,Generator,80.6,26.6
+01/01/2026,Air Conditioner,73.7,26.6
+2026-01-01,Computer Systems,47.5,26.6
+01/01/2026,Lighting,16.6,26.6
+2026-01-01,Workshop Tools,48.0,26.6
+2026-01-02,Generator,88.5,26.4
+02/01/2026,Air Conditioner,67.0,26.4
+2026-01-02,Computer Systems,37.5,26.4
+02/01/2026,Lighting,24.8,26.4
+2026-01-02,Workshop Tools,62.7,26.4
+2026-01-03,Generator,105.0,26.4
+2026-01-03,Air Conditioner,71.1,26.4
+2026-01-03,Computer Systems,37.5,26.4
+2026-01-03,Lighting,23.2,26.4
+2026-01-03,Workshop Tools,50.2,26.4
+2026-01-04,Generator,93.9,27.7
+2026-01-04,Air Conditioner,68.0,27.7
+04/01/2026,Computer Systems,40.8,27.7
+2026-01-04,Lighting,28.2,27.7
+2026-01-04,Workshop Tools,58.4,27.7
+05/01/2026,Generator,87.2,25.9
+2026-01-05,Air Conditioner,70.6,25.9
+2026-01-05,Computer Systems,43.1,25.9
+05/01/2026,Lighting,22.4,25.9
+2026-01-05,Workshop Tools,59.3,25.9
+2026-01-06,Generator,93.7,29.8
+2026-01-06,Air Conditioner,69.0,29.8
+2026-01-06,Computer Systems,43.9,29.8
+2026-01-06,Lighting,30.1,29.8
+2026-01-06,Workshop Tools,71.4,29.8
+07/01/2026,Generator,82.8,26.6
+2026-01-07,Air Conditioner,60.5,26.6
+2026-01-07,Computer Systems,45.9,26.6
+2026-01-07,Lighting,24.6,26.6
+2026-01-07,Workshop Tools,61.3,26.6
+08/01/2026,Generator,93.7,25.8
+2026-01-08,Air Conditioner,67.1,25.8
+08/01/2026,Computer Systems,42.3,25.8
+08/01/2026,Lighting,23.7,25.8
+2026-01-08,Workshop Tools,57.7,25.8
+09/01/2026,Generator,95.7,27.9
+09/01/2026,Air Conditioner,72.3,27.9
+09/01/2026,Computer Systems,48.3,27.9
+2026-01-09,Lighting,20.5,27.9
+2026-01-09,Workshop Tools,57.6,27.9
+10/01/2026,Generator,84.7,26.3
+2026-01-10,Air Conditioner,64.7,26.3
+2026-01-10,Computer Systems,50.1,26.3
+10/01/2026,Lighting,19.4,26.3
+10/01/2026,Workshop Tools,64.0,26.3
+2026-01-11,Generator,85.1,24.6
+2026-01-11,Air Conditioner,65.3,24.6
+2026-01-11,Computer Systems,42.1,24.6
+2026-01-11,Lighting,21.0,24.6
+11/01/2026,Workshop Tools,59.6,24.6
+2026-01-12,Generator,87.4,26.7
+2026-01-12,Air Conditioner,74.9,26.7
+12/01/2026,Computer Systems,41.6,26.7
+2026-01-12,Lighting,18.8,26.7
+2026-01-12,Workshop Tools,49.5,26.7
+2026-01-13,Generator,97.0,26.0
+2026-01-13,Air Conditioner,67.5,26.0
+2026-01-13,Computer Systems,45.0,26.0
+13/01/2026,Lighting,20.0,26.0
+13/01/2026,Workshop Tools,57.5,26.0
+2026-01-14,Generator,92.1,28.4
+14/01/2026,Air Conditioner,74.5,28.4
+14/01/2026,Computer Systems,42.1,28.4
+14/01/2026,Lighting,24.6,28.4
+14/01/2026,Workshop Tools,57.9,28.4
+2026-01-15,Generator,96.5,25.7
+2026-01-15,Air Conditioner,62.0,25.7
+2026-01-15,Computer Systems,41.0,25.7
+15/01/2026,Lighting,22.4,25.7
+2026-01-15,Workshop Tools,59.1,25.7
+2026-01-16,Generator,95.0,28.6
+2026-01-16,Air Conditioner,67.6,28.6
+2026-01-16,Computer Systems,45.7,28.6
+2026-01-16,Lighting,21.1,28.6
+2026-01-16,Workshop Tools,50.7,28.6
+17/01/2026,Generator,79.6,25.7
+17/01/2026,Air Conditioner,69.3,25.7
+2026-01-17,Computer Systems,36.1,25.7
+17/01/2026,Lighting,19.8,25.7
+2026-01-17,Workshop Tools,65.3,25.7
+2026-01-18,Generator,102.1,27.3
+2026-01-18,Air Conditioner,60.9,27.3
+2026-01-18,Computer Systems,42.6,27.3
+2026-01-18,Lighting,20.9,27.3
+18/01/2026,Workshop Tools,56.3,27.3
+19/01/2026,Generator,77.4,29.2
+2026-01-19,Air Conditioner,75.8,29.2
+2026-01-19,Computer Systems,48.4,29.2
+19/01/2026,Lighting,25.4,29.2
+2026-01-19,Workshop Tools,51.7,29.2
+2026-01-20,Generator,89.2,28.1
+2026-01-20,Air Conditioner,72.2,28.1
+2026-01-20,Computer Systems,45.4,28.1
+2026-01-20,Lighting,30.0,28.1
+20/01/2026,Workshop Tools,58.5,28.1
+2026-01-21,Generator,94.5,26.6
+21/01/2026,Air Conditioner,69.3,26.6
+2026-01-21,Computer Systems,49.8,26.6
+2026-01-21,Lighting,25.0,26.6
+21/01/2026,Workshop Tools,60.0,26.6
+22/01/2026,Generator,85.8,30.4
+22/01/2026,Air Conditioner,69.0,30.4
+2026-01-22,Computer Systems,44.3,30.4
+2026-01-22,Lighting,28.2,30.4
+22/01/2026,Workshop Tools,54.4,30.4
+2026-01-23,Generator,94.7,29.3
+2026-01-23,Air Conditioner,59.9,29.3
+2026-01-23,Computer Systems,41.8,29.3
+2026-01-23,Lighting,28.2,29.3
+23/01/2026,Workshop Tools,68.3,29.3
+24/01/2026,Generator,134.3,31.4
+2026-01-24,Air Conditioner,79.6,31.4
+24/01/2026,Computer Systems,45.8,31.4
+2026-01-24,Lighting,24.7,31.4
+24/01/2026,Workshop Tools,68.1,31.4
+25/01/2026,Generator,89.0,27.3
+25/01/2026,Air Conditioner,63.6,27.3
+2026-01-25,Computer Systems,43.0,27.3
+25/01/2026,Lighting,26.9,27.3
+25/01/2026,Workshop Tools,59.8,27.3
+2026-01-26,Generator,83.8,28.4
+26/01/2026,Air Conditioner,56.6,28.4
+2026-01-26,Computer Systems,43.0,28.4
+26/01/2026,Lighting,25.5,28.4
+2026-01-26,Workshop Tools,73.4,28.4
+27/01/2026,Generator,107.8,28.9
+2026-01-27,Air Conditioner,67.4,28.9
+27/01/2026,Computer Systems,40.2,28.9
+2026-01-27,Lighting,23.7,28.9
+2026-01-27,Workshop Tools,56.4,28.9
+28/01/2026,Generator,92.8,32.0
+28/01/2026,Air Conditioner,84.2,32.0
+28/01/2026,Computer Systems,47.3,32.0
+2026-01-28,Lighting,34.9,32.0
+28/01/2026,Workshop Tools,69.9,32.0
+2026-01-29,Generator,95.7,28.6
+2026-01-29,Air Conditioner,65.6,28.6
+2026-01-29,Computer Systems,48.6,28.6
+2026-01-29,Lighting,24.8,28.6
+2026-01-29,Workshop Tools,52.3,28.6
+30/01/2026,Generator,95.2,27.0
+2026-01-30,Air Conditioner,81.5,27.0
+30/01/2026,Computer Systems,44.1,27.0
+2026-01-30,Lighting,22.9,27.0
+2026-01-30,Workshop Tools,60.3,27.0
+2026-01-31,Generator,102.9,31.0
+31/01/2026,Air Conditioner,72.0,31.0
+2026-01-31,Computer Systems,56.4,31.0
+2026-01-31,Lighting,31.7,31.0
+2026-01-31,Workshop Tools,76.5,31.0
+2026-02-01,Generator,83.6,29.4
+2026-02-01,Air Conditioner,61.1,29.4
+2026-02-01,Computer Systems,56.5,29.4
+2026-02-01,Lighting,32.7,29.4
+01/02/2026,Workshop Tools,61.3,29.4
+02/02/2026,Generator,112.8,28.7
+02/02/2026,Air Conditioner,61.9,28.7
+02/02/2026,Computer Systems,41.3,28.7
+2026-02-02,Lighting,28.1,28.7
+2026-02-02,Workshop Tools,58.3,28.7
+2026-02-03,Generator,95.5,29.3
+2026-02-03,Air Conditioner,75.2,29.3
+2026-02-03,Computer Systems,55.0,29.3
+2026-02-03,Lighting,27.6,29.3
+2026-02-03,Workshop Tools,67.0,29.3
+2026-02-04,Generator,91.4,26.3
+2026-02-04,Air Conditioner,59.9,26.3
+04/02/2026,Computer Systems,35.4,26.3
+2026-02-04,Lighting,19.4,26.3
+2026-02-04,Workshop Tools,54.6,26.3
+2026-02-05,Generator,85.0,30.9
+2026-02-05,Air Conditioner,75.4,30.9
+2026-02-05,Computer Systems,47.5,30.9
+05/02/2026,Lighting,29.2,30.9
+05/02/2026,Workshop Tools,72.4,30.9
+2026-02-06,Generator,114.5,30.4
+06/02/2026,Air Conditioner,73.0,30.4
+06/02/2026,Computer Systems,45.5,30.4
+2026-02-06,Lighting,28.6,30.4
+2026-02-06,Workshop Tools,66.0,30.4
+07/02/2026,Generator,86.1,29.9
+2026-02-07,Air Conditioner,74.2,29.9
+2026-02-07,Computer Systems,49.7,29.9
+07/02/2026,Lighting,36.0,29.9
+2026-02-07,Workshop Tools,77.0,29.9
+2026-02-08,Generator,92.5,28.5
+2026-02-08,Air Conditioner,58.5,28.5
+2026-02-08,Computer Systems,42.6,28.5
+08/02/2026,Lighting,26.8,28.5
+2026-02-08,Workshop Tools,69.5,28.5
+2026-02-09,Generator,88.8,28.7
+2026-02-09,Air Conditioner,53.3,28.7
+2026-02-09,Computer Systems,45.4,28.7
+09/02/2026,Lighting,23.1,28.7
+09/02/2026,Workshop Tools,57.5,28.7
+2026-02-10,Generator,95.0,28.6
+2026-02-10,Air Conditioner,56.3,28.6
+10/02/2026,Computer Systems,38.1,28.6
+2026-02-10,Lighting,32.4,28.6
+2026-02-10,Workshop Tools,51.8,28.6
+2026-02-11,Generator,116.5,28.3
+2026-02-11,Air Conditioner,95.0,28.3
+11/02/2026,Computer Systems,39.3,28.3
+2026-02-11,Lighting,24.5,28.3
+11/02/2026,Workshop Tools,63.0,28.3
+2026-02-12,Generator,92.1,32.6
+2026-02-12,Air Conditioner,76.3,32.6
+2026-02-12,Computer Systems,57.5,32.6
+12/02/2026,Lighting,34.7,32.6
+12/02/2026,Workshop Tools,65.6,32.6
+2026-02-13,Generator,82.8,29.9
+2026-02-13,Air Conditioner,71.5,29.9
+2026-02-13,Computer Systems,47.0,29.9
+2026-02-13,Lighting,29.2,29.9
+2026-02-13,Workshop Tools,59.5,29.9
+2026-02-14,Generator,111.8,30.9
+14/02/2026,Air Conditioner,76.5,30.9
+2026-02-14,Computer Systems,52.1,30.9
+2026-02-14,Lighting,30.4,30.9
+2026-02-14,Workshop Tools,65.2,30.9
+15/02/2026,Generator,100.7,29.2
+2026-02-15,Air Conditioner,71.3,29.2
+2026-02-15,Computer Systems,58.4,29.2
+2026-02-15,Lighting,31.9,29.2
+2026-02-15,Workshop Tools,64.9,29.2
+2026-02-16,Generator,84.5,29.2
+2026-02-16,Air Conditioner,82.2,29.2
+2026-02-16,Computer Systems,48.6,29.2
+2026-02-16,Lighting,28.6,29.2
+16/02/2026,Workshop Tools,49.6,29.2
+2026-02-17,Generator,107.0,31.8
+2026-02-17,Air Conditioner,67.5,31.8
+17/02/2026,Computer Systems,49.3,31.8
+17/02/2026,Lighting,32.6,31.8
+2026-02-17,Workshop Tools,67.2,31.8
+18/02/2026,Generator,97.5,30.0
+2026-02-18,Air Conditioner,71.6,30.0
+2026-02-18,Computer Systems,49.5,30.0
+2026-02-18,Lighting,33.1,30.0
+18/02/2026,Workshop Tools,45.2,30.0
+2026-02-19,Generator,101.0,30.2
+2026-02-19,Air Conditioner,76.4,30.2
+2026-02-19,Computer Systems,46.9,30.2
+19/02/2026,Lighting,23.7,30.2
+2026-02-19,Workshop Tools,66.3,30.2
+2026-02-20,Generator,86.9,33.2
+20/02/2026,Air Conditioner,86.6,33.2
+20/02/2026,Computer Systems,52.6,33.2
+20/02/2026,Lighting,34.2,33.2
+20/02/2026,Workshop Tools,61.8,33.2
+21/02/2026,Generator,113.7,30.2
+2026-02-21,Air Conditioner,78.8,30.2
+2026-02-21,Computer Systems,58.3,30.2
+2026-02-21,Lighting,32.5,30.2
+2026-02-21,Workshop Tools,67.1,30.2
+22/02/2026,Generator,109.7,33.4
+2026-02-22,Air Conditioner,86.6,33.4
+2026-02-22,Computer Systems,53.0,33.4
+2026-02-22,Lighting,34.9,33.4
+2026-02-22,Workshop Tools,64.6,33.4
+2026-02-23,Generator,89.3,32.3
+23/02/2026,Air Conditioner,84.3,32.3
+2026-02-23,Computer Systems,51.7,32.3
+2026-02-23,Lighting,36.2,32.3
+2026-02-23,Workshop Tools,73.1,32.3
+24/02/2026,Generator,113.4,33.6
+2026-02-24,Air Conditioner,66.9,33.6
+24/02/2026,Computer Systems,54.7,33.6
+2026-02-24,Lighting,31.6,33.6
+24/02/2026,Workshop Tools,66.3,33.6
+2026-02-25,Generator,111.6,33.2
+2026-02-25,Air Conditioner,73.5,33.2
+25/02/2026,Computer Systems,48.9,33.2
+25/02/2026,Lighting,34.5,33.2
+2026-02-25,Workshop Tools,60.6,33.2
+26/02/2026,Generator,102.1,30.0
+2026-02-26,Air Conditioner,83.3,30.0
+2026-02-26,Computer Systems,51.9,30.0
+2026-02-26,Lighting,,30.0
+2026-02-26,Workshop Tools,65.8,30.0
+2026-02-27,Generator,105.4,31.2
+27/02/2026,Air Conditioner,89.2,31.2
+2026-02-27,Computer Systems,39.5,31.2
+27/02/2026,Lighting,28.9,31.2
+27/02/2026,Workshop Tools,69.9,31.2
+28/02/2026,Generator,113.1,28.7
+2026-02-28,Air Conditioner,74.4,28.7
+28/02/2026,Computer Systems,50.9,28.7
+2026-02-28,Lighting,24.6,28.7
+2026-02-28,Workshop Tools,67.2,28.7
+2026-03-01,Generator,106.2,32.8
+2026-03-01,Air Conditioner,80.5,32.8
+2026-03-01,Computer Systems,55.0,32.8
+2026-03-01,Lighting,31.0,32.8
+01/03/2026,Workshop Tools,67.5,32.8
+2026-03-02,Generator,104.7,31.0
+2026-03-02,Air Conditioner,83.8,31.0
+2026-03-02,Computer Systems,44.6,31.0
+2026-03-02,Lighting,30.0,31.0
+2026-03-02,Workshop Tools,76.0,31.0
+2026-03-03,Generator,89.5,30.1
+2026-03-03,Air Conditioner,75.6,30.1
+2026-03-03,Computer Systems,53.4,30.1
+2026-03-03,Lighting,28.9,30.1
+2026-03-03,Workshop Tools,73.4,30.1
+2026-03-04,Generator,112.9,32.6
+04/03/2026,Air Conditioner,82.9,32.6
+04/03/2026,Computer Systems,65.8,32.6
+2026-03-04,Lighting,32.6,32.6
+2026-03-04,Workshop Tools,53.8,32.6
+2026-03-05,Generator,100.1,33.8
+2026-03-05,Air Conditioner,81.3,33.8
+05/03/2026,Computer Systems,62.4,33.8
+05/03/2026,Lighting,30.6,33.8
+05/03/2026,Workshop Tools,61.4,33.8
+2026-03-06,Generator,87.7,29.0
+06/03/2026,Air Conditioner,75.5,29.0
+2026-03-06,Computer Systems,49.6,29.0
+2026-03-06,Lighting,27.6,29.0
+2026-03-06,Workshop Tools,51.6,29.0
+07/03/2026,Generator,95.6,28.0
+07/03/2026,Air Conditioner,66.0,28.0
+07/03/2026,Computer Systems,47.4,28.0
+07/03/2026,Lighting,27.1,28.0
+07/03/2026,Workshop Tools,61.0,28.0
+2026-03-08,Generator,105.9,32.6
+2026-03-08,Air Conditioner,82.8,32.6
+2026-03-08,Computer Systems,49.5,32.6
+2026-03-08,Lighting,32.8,32.6
+08/03/2026,Workshop Tools,69.7,32.6
+2026-03-09,Generator,99.1,32.8
+2026-03-09,Air Conditioner,82.9,32.8
+2026-03-09,Computer Systems,52.1,32.8
+2026-03-09,Lighting,33.2,32.8
+09/03/2026,Workshop Tools,74.5,32.8
+10/03/2026,Generator,81.3,28.6
+10/03/2026,Air Conditioner,58.6,28.6
+2026-03-10,Computer Systems,33.4,28.6
+2026-03-10,Lighting,24.0,28.6
+2026-03-10,Workshop Tools,66.4,28.6
+2026-03-11,Generator,103.0,31.2
+2026-03-11,Air Conditioner,84.9,31.2
+11/03/2026,Computer Systems,57.9,31.2
+11/03/2026,Lighting,30.5,31.2
+2026-03-11,Workshop Tools,75.5,31.2
+2026-03-12,Generator,92.3,31.8
+2026-03-12,Air Conditioner,71.8,31.8
+12/03/2026,Computer Systems,43.8,31.8
+2026-03-12,Lighting,29.1,31.8
+12/03/2026,Workshop Tools,64.2,31.8
+2026-03-13,Generator,123.4,32.9
+13/03/2026,Air Conditioner,67.2,32.9
+13/03/2026,Computer Systems,55.9,32.9
+2026-03-13,Lighting,30.7,32.9
+2026-03-13,Workshop Tools,72.2,32.9
+2026-03-14,Generator,80.4,31.5
+2026-03-14,Air Conditioner,84.1,31.5
+2026-03-14,Computer Systems,48.1,31.5
+2026-03-14,Lighting,29.7,31.5
+2026-03-14,Workshop Tools,58.6,31.5
+2026-03-15,Generator,104.8,30.8
+15/03/2026,Air Conditioner,73.4,30.8
+2026-03-15,Computer Systems,51.7,30.8
+15/03/2026,Lighting,,30.8
+2026-03-15,Workshop Tools,74.5,30.8
+16/03/2026,Generator,84.0,31.3
+2026-03-16,Air Conditioner,84.8,31.3
+2026-03-16,Computer Systems,49.1,31.3
+2026-03-16,Lighting,34.2,31.3
+2026-03-16,Workshop Tools,68.6,31.3
+17/03/2026,Generator,105.5,31.6
+2026-03-17,Air Conditioner,92.9,31.6
+2026-03-17,Computer Systems,62.7,31.6
+2026-03-17,Lighting,31.7,31.6
+2026-03-17,Workshop Tools,67.6,31.6
+2026-03-18,Generator,95.1,33.4
+2026-03-18,Air Conditioner,82.6,33.4
+2026-03-18,Computer Systems,54.6,33.4
+18/03/2026,Lighting,35.7,33.4
+2026-03-18,Workshop Tools,63.8,33.4
+2026-03-19,Generator,74.0,29.5
+2026-03-19,Air Conditioner,63.2,29.5
+2026-03-19,Computer Systems,45.2,29.5
+2026-03-19,Lighting,26.7,29.5
+2026-03-19,Workshop Tools,76.6,29.5
+2026-03-20,Generator,94.0,33.5
+2026-03-20,Air Conditioner,82.9,33.5
+2026-03-20,Computer Systems,52.7,33.5
+20/03/2026,Lighting,34.1,33.5
+2026-03-20,Workshop Tools,71.3,33.5
+21/03/2026,Generator,99.8,32.8
+21/03/2026,Air Conditioner,87.6,32.8
+2026-03-21,Computer Systems,47.5,32.8
+2026-03-21,Lighting,33.7,32.8
+2026-03-21,Workshop Tools,87.4,32.8
+22/03/2026,Generator,119.0,32.2
+22/03/2026,Air Conditioner,78.4,32.2
+2026-03-22,Computer Systems,55.8,32.2
+22/03/2026,Lighting,32.5,32.2
+22/03/2026,Workshop Tools,66.4,32.2
+23/03/2026,Generator,104.9,30.8
+2026-03-23,Air Conditioner,67.8,30.8
+2026-03-23,Computer Systems,53.6,30.8
+2026-03-23,Lighting,33.2,30.8
+2026-03-23,Workshop Tools,67.6,30.8
+24/03/2026,Generator,106.5,31.5
+2026-03-24,Air Conditioner,73.7,31.5
+2026-03-24,Computer Systems,56.4,31.5
+24/03/2026,Lighting,25.8,31.5
+24/03/2026,Workshop Tools,63.9,31.5
+25/03/2026,Generator,79.7,29.0
+25/03/2026,Air Conditioner,83.2,29.0
+2026-03-25,Computer Systems,51.6,29.0
+2026-03-25,Lighting,24.6,29.0
+25/03/2026,Workshop Tools,50.9,29.0
+2026-03-26,Generator,87.9,27.5
+2026-03-26,Air Conditioner,89.5,27.5
+2026-03-26,Computer Systems,46.5,27.5
+2026-03-26,Lighting,22.5,27.5
+2026-03-26,Workshop Tools,62.5,27.5
+2026-03-27,Generator,94.6,29.6
+27/03/2026,Air Conditioner,73.8,29.6
+2026-03-27,Computer Systems,47.5,29.6
+27/03/2026,Lighting,30.3,29.6
+2026-03-27,Workshop Tools,65.4,29.6
+2026-03-28,Generator,96.1,33.0
+28/03/2026,Air Conditioner,86.5,33.0
+2026-03-28,Computer Systems,62.8,33.0
+28/03/2026,Lighting,31.1,33.0
+28/03/2026,Workshop Tools,62.6,33.0
+29/03/2026,Generator,103.6,34.0
+2026-03-29,Air Conditioner,92.6,34.0
+29/03/2026,Computer Systems,53.4,34.0
+2026-03-29,Lighting,40.2,34.0
+29/03/2026,Workshop Tools,71.7,34.0
+2026-03-30,Generator,120.7,32.4
+2026-03-30,Air Conditioner,74.9,32.4
+2026-03-30,Computer Systems,47.8,32.4
+2026-03-30,Lighting,31.5,32.4
+2026-03-30,Workshop Tools,71.1,32.4
+2026-03-31,Generator,105.2,29.6
+2026-03-31,Air Conditioner,68.4,29.6
+2026-03-31,Computer Systems,54.2,29.6
+2026-03-31,Lighting,20.8,29.6
+2026-03-31,Workshop Tools,57.3,29.6
+2026-04-01,Generator,88.2,29.5
+01/04/2026,Air Conditioner,74.7,29.5
+01/04/2026,Computer Systems,46.7,29.5
+2026-04-01,Lighting,26.9,29.5
+2026-04-01,Workshop Tools,61.5,29.5
+2026-04-02,Generator,91.3,32.3
+2026-04-02,Air Conditioner,83.7,32.3
+2026-04-02,Computer Systems,56.3,32.3
+2026-04-02,Lighting,33.9,32.3
+02/04/2026,Workshop Tools,71.8,32.3
+03/04/2026,Generator,126.2,32.4
+2026-04-03,Air Conditioner,77.3,32.4
+2026-04-03,Computer Systems,51.3,32.4
+2026-04-03,Lighting,30.7,32.4
+2026-04-03,Workshop Tools,60.6,32.4
+2026-04-04,Generator,88.7,30.1
+04/04/2026,Air Conditioner,73.2,30.1
+2026-04-04,Computer Systems,50.6,30.1
+04/04/2026,Lighting,29.0,30.1
+2026-04-04,Workshop Tools,58.3,30.1
+2026-04-05,Generator,113.0,33.3
+05/04/2026,Air Conditioner,78.3,33.3
+2026-04-05,Computer Systems,51.1,33.3
+05/04/2026,Lighting,36.3,33.3
+05/04/2026,Workshop Tools,71.0,33.3
+06/04/2026,Generator,97.5,29.8
+06/04/2026,Air Conditioner,75.5,29.8
+2026-04-06,Computer Systems,43.4,29.8
+2026-04-06,Lighting,28.8,29.8
+2026-04-06,Workshop Tools,52.8,29.8
+2026-04-07,Generator,120.0,34.0
+07/04/2026,Air Conditioner,78.6,34.0
+07/04/2026,Computer Systems,57.7,34.0
+2026-04-07,Lighting,28.5,34.0
+07/04/2026,Workshop Tools,62.4,34.0
+2026-04-08,Generator,89.1,31.5
+08/04/2026,Air Conditioner,82.3,31.5
+2026-04-08,Computer Systems,62.1,31.5
+2026-04-08,Lighting,27.8,31.5
+08/04/2026,Workshop Tools,60.3,31.5
+09/04/2026,Generator,121.1,32.3
+2026-04-09,Air Conditioner,67.5,32.3
+09/04/2026,Computer Systems,54.1,32.3
+2026-04-09,Lighting,38.2,32.3
+2026-04-09,Workshop Tools,55.8,32.3
+10/04/2026,Generator,93.8,30.0
+2026-04-10,Air Conditioner,69.2,30.0
+2026-04-10,Computer Systems,53.0,30.0
+2026-04-10,Lighting,29.3,30.0
+2026-04-10,Workshop Tools,50.8,30.0
+11/04/2026,Generator,96.9,32.7
+11/04/2026,Air Conditioner,89.1,32.7
+2026-04-11,Computer Systems,50.1,32.7
+2026-04-11,Lighting,31.5,32.7
+11/04/2026,Workshop Tools,72.3,32.7
+12/04/2026,Generator,109.2,33.0
+2026-04-12,Air Conditioner,64.9,33.0
+2026-04-12,Computer Systems,57.0,33.0
+12/04/2026,Lighting,31.0,33.0
+2026-04-12,Workshop Tools,70.8,33.0
+2026-04-13,Generator,103.2,29.7
+2026-04-13,Air Conditioner,66.4,29.7
+13/04/2026,Computer Systems,41.2,29.7
+13/04/2026,Lighting,30.3,29.7
+2026-04-13,Workshop Tools,64.9,29.7
+2026-04-14,Generator,116.8,30.9
+2026-04-14,Air Conditioner,71.6,30.9
+2026-04-14,Computer Systems,50.5,30.9
+2026-04-14,Lighting,31.1,30.9
+2026-04-14,Workshop Tools,60.8,30.9
+2026-04-15,Generator,97.1,32.5
+2026-04-15,Air Conditioner,74.7,32.5
+2026-04-15,Computer Systems,60.5,32.5
+15/04/2026,Lighting,30.0,32.5
+2026-04-15,Workshop Tools,50.8,32.5
+2026-04-16,Generator,135.3,34.2
+16/04/2026,Air Conditioner,77.8,34.2
+2026-04-16,Computer Systems,45.7,34.2
+16/04/2026,Lighting,35.3,34.2
+16/04/2026,Workshop Tools,69.1,34.2
+2026-04-17,Generator,88.6,31.5
+17/04/2026,Air Conditioner,81.2,31.5
+2026-04-17,Computer Systems,54.1,31.5
+2026-04-17,Lighting,26.8,31.5
+2026-04-17,Workshop Tools,71.3,31.5
+18/04/2026,Generator,109.3,34.8
+18/04/2026,Air Conditioner,79.5,34.8
+18/04/2026,Computer Systems,56.5,34.8
+18/04/2026,Lighting,39.1,34.8
+2026-04-18,Workshop Tools,59.8,34.8
+2026-04-19,Generator,97.7,32.0
+19/04/2026,Air Conditioner,92.7,32.0
+2026-04-19,Computer Systems,51.2,32.0
+2026-04-19,Lighting,37.1,32.0
+19/04/2026,Workshop Tools,59.2,32.0
+20/04/2026,Generator,106.9,32.6
+2026-04-20,Air Conditioner,70.9,32.6
+2026-04-20,Computer Systems,54.2,32.6
+20/04/2026,Lighting,36.9,32.6
+2026-04-20,Workshop Tools,65.9,32.6
+2026-04-21,Generator,96.8,29.1
+2026-04-21,Air Conditioner,64.4,29.1
+21/04/2026,Computer Systems,45.2,29.1
+21/04/2026,Lighting,26.8,29.1
+2026-04-21,Workshop Tools,49.7,29.1
+22/04/2026,Generator,102.7,29.2
+2026-04-22,Air Conditioner,67.8,29.2
+2026-04-22,Computer Systems,33.3,29.2
+22/04/2026,Lighting,29.5,29.2
+2026-04-22,Workshop Tools,64.1,29.2
+2026-04-23,Generator,84.5,30.5
+2026-04-23,Air Conditioner,81.5,30.5
+2026-04-23,Computer Systems,51.4,30.5
+2026-04-23,Lighting,36.7,30.5
+2026-04-23,Workshop Tools,67.5,30.5
+2026-04-24,Generator,100.5,32.1
+2026-04-24,Air Conditioner,84.3,32.1
+2026-04-24,Computer Systems,55.8,32.1
+24/04/2026,Lighting,36.2,32.1
+24/04/2026,Workshop Tools,,32.1
+25/04/2026,Generator,94.7,30.9
+2026-04-25,Air Conditioner,81.8,30.9
+2026-04-25,Computer Systems,58.2,30.9
+2026-04-25,Lighting,28.8,30.9
+2026-04-25,Workshop Tools,62.1,30.9
+2026-04-26,Generator,99.3,31.9
+2026-04-26,Air Conditioner,85.1,31.9
+26/04/2026,Computer Systems,39.9,31.9
+2026-04-26,Lighting,29.6,31.9
+2026-04-26,Workshop Tools,61.4,31.9
+2026-04-27,Generator,83.9,27.9
+27/04/2026,Air Conditioner,62.2,27.9
+2026-04-27,Computer Systems,43.8,27.9
+2026-04-27,Lighting,28.2,27.9
+2026-04-27,Workshop Tools,58.1,27.9
+2026-04-28,Generator,97.6,29.8
+2026-04-28,Air Conditioner,82.1,29.8
+2026-04-28,Computer Systems,43.0,29.8
+2026-04-28,Lighting,25.6,29.8
+2026-04-28,Workshop Tools,67.3,29.8
+2026-04-29,Generator,107.8,31.0
+29/04/2026,Air Conditioner,75.3,31.0
+2026-04-29,Computer Systems,54.2,31.0
+2026-04-29,Lighting,27.3,31.0
+29/04/2026,Workshop Tools,65.3,31.0
+2026-04-30,Generator,86.5,31.0
+2026-04-30,Air Conditioner,62.2,31.0
+2026-04-30,Computer Systems,54.0,31.0
+2026-04-30,Lighting,29.3,31.0
+30/04/2026,Workshop Tools,58.0,31.0
+2026-05-01,Generator,113.4,31.1
+01/05/2026,Air Conditioner,56.4,31.1
+2026-05-01,Computer Systems,42.5,31.1
+2026-05-01,Lighting,27.8,31.1
+2026-05-01,Workshop Tools,76.1,31.1
+02/05/2026,Generator,110.2,31.6
+02/05/2026,Air Conditioner,66.9,31.6
+2026-05-02,Computer Systems,45.4,31.6
+2026-05-02,Lighting,32.8,31.6
+2026-05-02,Workshop Tools,66.9,31.6
+03/05/2026,Generator,100.0,31.9
+03/05/2026,Air Conditioner,79.4,31.9
+2026-05-03,Computer Systems,53.0,31.9
+03/05/2026,Lighting,34.4,31.9
+2026-05-03,Workshop Tools,72.9,31.9
+2026-05-04,Generator,70.5,28.6
+04/05/2026,Air Conditioner,79.6,28.6
+2026-05-04,Computer Systems,52.6,28.6
+04/05/2026,Lighting,23.1,28.6
+2026-05-04,Workshop Tools,47.8,28.6
+2026-05-05,Generator,111.3,31.2
+2026-05-05,Air Conditioner,90.8,31.2
+05/05/2026,Computer Systems,53.5,31.2
+2026-05-05,Lighting,29.6,31.2
+2026-05-05,Workshop Tools,59.3,31.2
+06/05/2026,Generator,96.9,31.0
+06/05/2026,Air Conditioner,66.8,31.0
+06/05/2026,Computer Systems,61.4,31.0
+2026-05-06,Lighting,35.7,31.0
+2026-05-06,Workshop Tools,73.5,31.0
+2026-05-07,Generator,107.5,29.5
+2026-05-07,Air Conditioner,78.1,29.5
+2026-05-07,Computer Systems,50.1,29.5
+2026-05-07,Lighting,31.5,29.5
+2026-05-07,Workshop Tools,67.3,29.5
+2026-05-08,Generator,109.4,31.9
+08/05/2026,Air Conditioner,80.0,31.9
+2026-05-08,Computer Systems,42.5,31.9
+2026-05-08,Lighting,32.4,31.9
+08/05/2026,Workshop Tools,63.1,31.9
+2026-05-09,Generator,115.7,28.9
+09/05/2026,Air Conditioner,86.1,28.9
+2026-05-09,Computer Systems,53.9,28.9
+2026-05-09,Lighting,27.3,28.9
+2026-05-09,Workshop Tools,71.3,28.9
+10/05/2026,Generator,102.2,30.7
+10/05/2026,Air Conditioner,65.7,30.7
+10/05/2026,Computer Systems,52.1,30.7
+10/05/2026,Lighting,30.1,30.7
+10/05/2026,Workshop Tools,55.5,30.7
+11/05/2026,Generator,98.7,30.6
+2026-05-11,Air Conditioner,89.7,30.6
+11/05/2026,Computer Systems,54.5,30.6
+11/05/2026,Lighting,29.7,30.6
+2026-05-11,Workshop Tools,66.4,30.6
+2026-05-12,Generator,97.5,30.6
+2026-05-12,Air Conditioner,65.7,30.6
+2026-05-12,Computer Systems,49.0,30.6
+2026-05-12,Lighting,27.5,30.6
+2026-05-12,Workshop Tools,55.8,30.6
+2026-05-13,Generator,105.4,31.3
+2026-05-13,Air Conditioner,60.9,31.3
+2026-05-13,Computer Systems,50.2,31.3
+13/05/2026,Lighting,33.9,31.3
+2026-05-13,Workshop Tools,73.5,31.3
+14/05/2026,Generator,102.6,32.0
+2026-05-14,Air Conditioner,70.1,32.0
+14/05/2026,Computer Systems,46.3,32.0
+14/05/2026,Lighting,33.2,32.0
+14/05/2026,Workshop Tools,69.9,32.0
+2026-05-15,Generator,115.3,32.3
+15/05/2026,Air Conditioner,76.6,32.3
+2026-05-15,Computer Systems,46.0,32.3
+2026-05-15,Lighting,31.8,32.3
+15/05/2026,Workshop Tools,69.3,32.3
+2026-05-16,Generator,92.0,30.0
+16/05/2026,Air Conditioner,75.7,30.0
+16/05/2026,Computer Systems,45.9,30.0
+2026-05-16,Lighting,26.7,30.0
+2026-05-16,Workshop Tools,65.8,30.0
+17/05/2026,Generator,100.7,29.6
+2026-05-17,Air Conditioner,75.2,29.6
+17/05/2026,Computer Systems,41.8,29.6
+2026-05-17,Lighting,26.5,29.6
+2026-05-17,Workshop Tools,73.3,29.6
+2026-05-18,Generator,71.6,28.4
+2026-05-18,Air Conditioner,55.1,28.4
+18/05/2026,Computer Systems,45.9,28.4
+2026-05-18,Lighting,25.8,28.4
+2026-05-18,Workshop Tools,59.9,28.4
+2026-05-19,Generator,71.6,31.9
+19/05/2026,Air Conditioner,80.4,31.9
+2026-05-19,Computer Systems,60.5,31.9
+2026-05-19,Lighting,28.6,31.9
+19/05/2026,Workshop Tools,64.3,31.9
+20/05/2026,Generator,86.4,28.9
+2026-05-20,Air Conditioner,68.8,28.9
+2026-05-20,Computer Systems,54.3,28.9
+20/05/2026,Lighting,32.1,28.9
+2026-05-20,Workshop Tools,59.2,28.9
+2026-05-21,Generator,104.0,32.8
+2026-05-21,Air Conditioner,93.4,32.8
+2026-05-21,Computer Systems,53.1,32.8
+2026-05-21,Lighting,34.0,32.8
+2026-05-21,Workshop Tools,71.3,32.8
+2026-05-22,Generator,116.6,34.6
+2026-05-22,Air Conditioner,76.0,34.6
+2026-05-22,Computer Systems,62.1,34.6
+2026-05-22,Lighting,35.8,34.6
+2026-05-22,Workshop Tools,68.4,34.6
+23/05/2026,Generator,101.0,31.1
+2026-05-23,Air Conditioner,78.0,31.1
+2026-05-23,Computer Systems,50.7,31.1
+2026-05-23,Lighting,31.7,31.1
+2026-05-23,Workshop Tools,68.7,31.1
+2026-05-24,Generator,,26.8
+2026-05-24,Air Conditioner,59.6,26.8
+2026-05-24,Computer Systems,35.0,26.8
+24/05/2026,Lighting,22.6,26.8
+24/05/2026,Workshop Tools,58.4,26.8
+25/05/2026,Generator,105.5,28.6
+25/05/2026,Air Conditioner,59.8,28.6
+2026-05-25,Computer Systems,43.8,28.6
+2026-05-25,Lighting,24.3,28.6
+2026-05-25,Workshop Tools,60.7,28.6
+26/05/2026,Generator,87.0,29.9
+2026-05-26,Air Conditioner,79.6,29.9
+26/05/2026,Computer Systems,48.8,29.9
+2026-05-26,Lighting,22.8,29.9
+26/05/2026,Workshop Tools,49.4,29.9
+2026-05-27,Generator,95.0,29.4
+27/05/2026,Air Conditioner,71.7,29.4
+2026-05-27,Computer Systems,47.4,29.4
+2026-05-27,Lighting,28.2,29.4
+2026-05-27,Workshop Tools,69.4,29.4
+28/05/2026,Generator,81.1,27.7
+2026-05-28,Air Conditioner,60.3,27.7
+2026-05-28,Computer Systems,46.0,27.7
+2026-05-28,Lighting,28.2,27.7
+2026-05-28,Workshop Tools,56.3,27.7
+2026-05-29,Generator,71.1,25.5
+29/05/2026,Air Conditioner,58.5,25.5
+29/05/2026,Computer Systems,37.5,25.5
+29/05/2026,Lighting,19.3,25.5
+29/05/2026,Workshop Tools,55.8,25.5
+2026-05-30,Generator,108.3,28.7
+2026-05-30,Air Conditioner,65.6,28.7
+2026-05-30,Computer Systems,41.6,28.7
+2026-05-30,Lighting,27.7,28.7
+2026-05-30,Workshop Tools,50.2,28.7
+2026-05-31,Generator,99.2,29.7
+2026-05-31,Air Conditioner,71.8,29.7
+31/05/2026,Computer Systems,56.6,29.7
+2026-05-31,Lighting,26.2,29.7
+2026-05-31,Workshop Tools,77.9,29.7
+01/06/2026,Generator,81.6,28.7
+2026-06-01,Air Conditioner,71.8,28.7
+2026-06-01,Computer Systems,40.4,28.7
+2026-06-01,Lighting,23.9,28.7
+2026-06-01,Workshop Tools,64.1,28.7
+2026-06-02,Generator,91.1,29.8
+02/06/2026,Air Conditioner,81.4,29.8
+02/06/2026,Computer Systems,54.4,29.8
+2026-06-02,Lighting,32.5,29.8
+2026-06-02,Workshop Tools,67.0,29.8
+2026-06-03,Generator,78.7,30.9
+2026-06-03,Air Conditioner,72.5,30.9
+2026-06-03,Computer Systems,45.5,30.9
+2026-06-03,Lighting,30.5,30.9
+03/06/2026,Workshop Tools,61.1,30.9
+04/06/2026,Generator,117.3,28.5
+04/06/2026,Air Conditioner,69.4,28.5
+04/06/2026,Computer Systems,48.1,28.5
+2026-06-04,Lighting,25.2,28.5
+2026-06-04,Workshop Tools,61.4,28.5
+05/06/2026,Generator,101.3,28.7
+2026-06-05,Air Conditioner,81.0,28.7
+2026-06-05,Computer Systems,55.1,28.7
+05/06/2026,Lighting,27.1,28.7
+05/06/2026,Workshop Tools,65.4,28.7
+06/06/2026,Generator,91.9,26.8
+2026-06-06,Air Conditioner,75.8,26.8
+06/06/2026,Computer Systems,47.6,26.8
+06/06/2026,Lighting,23.5,26.8
+06/06/2026,Workshop Tools,64.3,26.8
+2026-06-07,Generator,110.8,29.2
+07/06/2026,Air Conditioner,74.6,29.2
+2026-06-07,Computer Systems,45.2,29.2
+07/06/2026,Lighting,28.2,29.2
+2026-06-07,Workshop Tools,41.0,29.2
+2026-06-08,Generator,55.1,28.9
+2026-06-08,Air Conditioner,57.2,28.9
+08/06/2026,Computer Systems,49.1,28.9
+2026-06-08,Lighting,28.1,28.9
+2026-06-08,Workshop Tools,53.3,28.9
+09/06/2026,Generator,109.2,27.2
+09/06/2026,Air Conditioner,64.5,27.2
+2026-06-09,Computer Systems,55.7,27.2
+2026-06-09,Lighting,23.6,27.2
+09/06/2026,Workshop Tools,61.5,27.2
+10/06/2026,Generator,101.2,30.6
+2026-06-10,Air Conditioner,66.3,30.6
+2026-06-10,Computer Systems,49.1,30.6
+2026-06-10,Lighting,29.6,30.6
+2026-06-10,Workshop Tools,54.8,30.6
+2026-06-11,Generator,86.0,27.7
+11/06/2026,Air Conditioner,77.2,27.7
+2026-06-11,Computer Systems,44.6,27.7
+2026-06-11,Lighting,23.6,27.7
+11/06/2026,Workshop Tools,58.7,27.7
+12/06/2026,Generator,102.6,28.3
+2026-06-12,Air Conditioner,62.2,28.3
+2026-06-12,Computer Systems,39.9,28.3
+12/06/2026,Lighting,28.9,28.3
+2026-06-12,Workshop Tools,57.6,28.3
+2026-06-13,Generator,96.0,25.8
+2026-06-13,Air Conditioner,69.8,25.8
+2026-06-13,Computer Systems,32.7,25.8
+2026-06-13,Lighting,21.6,25.8
+2026-06-13,Workshop Tools,61.3,25.8
+14/06/2026,Generator,102.8,28.3
+2026-06-14,Air Conditioner,58.8,28.3
+2026-06-14,Computer Systems,47.4,28.3
+14/06/2026,Lighting,24.7,28.3
+14/06/2026,Workshop Tools,57.1,28.3
+15/06/2026,Generator,113.6,29.0
+2026-06-15,Air Conditioner,86.8,29.0
+2026-06-15,Computer Systems,53.9,29.0
+15/06/2026,Lighting,26.4,29.0
+2026-06-15,Workshop Tools,64.3,29.0
+2026-06-16,Generator,97.7,28.7
+16/06/2026,Air Conditioner,72.4,28.7
+2026-06-16,Computer Systems,50.8,28.7
+16/06/2026,Lighting,26.1,28.7
+2026-06-16,Workshop Tools,56.1,28.7
+2026-06-17,Generator,100.2,26.9
+17/06/2026,Air Conditioner,68.0,26.9
+2026-06-17,Computer Systems,44.8,26.9
+2026-06-17,Lighting,25.0,26.9
+2026-06-17,Workshop Tools,55.2,26.9
+2026-06-18,Generator,100.2,28.5
+2026-06-18,Air Conditioner,60.6,28.5
+18/06/2026,Computer Systems,53.7,28.5
+2026-06-18,Lighting,24.4,28.5
+2026-06-18,Workshop Tools,49.0,28.5
+2026-06-19,Generator,79.2,25.7
+2026-06-19,Air Conditioner,66.3,25.7
+2026-06-19,Computer Systems,39.4,25.7
+19/06/2026,Lighting,19.9,25.7
+2026-06-19,Workshop Tools,60.3,25.7
+20/06/2026,Generator,98.0,27.7
+2026-06-20,Air Conditioner,72.9,27.7
+2026-06-20,Computer Systems,47.8,27.7
+2026-06-20,Lighting,18.1,27.7
+2026-06-20,Workshop Tools,56.8,27.7
+21/06/2026,Generator,87.9,23.8
+2026-06-21,Air Conditioner,62.4,23.8
+2026-06-21,Computer Systems,43.1,23.8
+2026-06-21,Lighting,21.0,23.8
+21/06/2026,Workshop Tools,53.9,23.8
+22/06/2026,Generator,97.3,26.2
+2026-06-22,Air Conditioner,62.4,26.2
+2026-06-22,Computer Systems,41.8,26.2
+2026-06-22,Lighting,24.8,26.2
+22/06/2026,Workshop Tools,,26.2
+2026-06-23,Generator,102.9,28.1
+2026-06-23,Air Conditioner,62.1,28.1
+2026-06-23,Computer Systems,50.4,28.1
+23/06/2026,Lighting,27.2,28.1
+2026-06-23,Workshop Tools,60.9,28.1
+2026-06-24,Generator,80.9,25.6
+24/06/2026,Air Conditioner,61.2,25.6
+2026-06-24,Computer Systems,43.7,25.6
+2026-06-24,Lighting,17.9,25.6
+24/06/2026,Workshop Tools,58.9,25.6
+25/06/2026,Generator,86.9,24.8
+2026-06-25,Air Conditioner,65.2,24.8
+25/06/2026,Computer Systems,52.5,24.8
+25/06/2026,Lighting,15.1,24.8
+2026-06-25,Workshop Tools,64.9,24.8
+2026-06-26,Generator,97.5,26.8
+26/06/2026,Air Conditioner,68.8,26.8
+26/06/2026,Computer Systems,45.2,26.8
+2026-06-26,Lighting,22.4,26.8
+2026-06-26,Workshop Tools,68.3,26.8
+2026-06-27,Generator,103.9,25.8
+2026-06-27,Air Conditioner,60.6,25.8
+2026-06-27,Computer Systems,40.7,25.8
+2026-06-27,Lighting,17.8,25.8
+27/06/2026,Workshop Tools,59.3,25.8
+2026-06-28,Generator,95.1,28.5
+2026-06-28,Air Conditioner,69.3,28.5
+28/06/2026,Computer Systems,39.9,28.5
+28/06/2026,Lighting,25.3,28.5
+2026-06-28,Workshop Tools,49.5,28.5
+29/06/2026,Generator,92.0,24.9
+29/06/2026,Air Conditioner,75.5,24.9
+29/06/2026,Computer Systems,54.6,24.9
+2026-06-29,Lighting,17.6,24.9
+2026-06-29,Workshop Tools,64.7,24.9
+2026-02-21,Air Conditioner,78.8,30.2
+18/04/2026,Lighting,39.1,34.8
+2026-02-21,Workshop Tools,67.1,30.2
+2026-04-08,Generator,89.1,31.5
+2026-04-01,Lighting,26.9,29.5
+2026-06-18,Air Conditioner,60.6,28.5
