@@ -48,11 +48,6 @@
   .hero .kicker{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
   .hero h1{font-size:clamp(2rem,5.4vw,3.3rem);font-weight:700;letter-spacing:-.01em;max-width:16ch}
   .hero .lede{font-size:clamp(1.02rem,2.2vw,1.2rem);color:var(--muted);max-width:62ch;margin:16px 0 0}
-  .byline{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.9rem}
-  .byline b{font-weight:650}
-  .byline span{color:var(--muted)}
-  .byline span b{color:var(--ink)}
-
   /* ---------- Stat strip ---------- */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 6px}
   .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 14px;box-shadow:var(--shadow)}
@@ -150,15 +145,9 @@
 <div class="wrap">
   <!-- ================= HERO ================= -->
   <header class="hero">
-    <p class="kicker">SIWES Project · Data Analysis &amp; Machine Learning</p>
+    <p class="kicker">Olisa Power Tech · Nnewi, Anambra State</p>
     <h1>Electricity Consumption Analysis</h1>
-    <p class="lede">Six months of daily electricity records from Olisa Power Tech — 900 clean records covering 180 days — cleaned, summarised and modelled in Python to predict consumption, flag high-demand days, and group similar usage patterns.</p>
-    <div class="byline">
-      <span><b>Chima Victor Collins</b> · Reg. No. 2023514180</span>
-      <span>Department of <b>Computer Science</b>, Nnamdi Azikiwe University, Awka</span>
-      <span>SIWES training at <b>Olisa Power Tech</b>, Nnewi, Anambra State</span>
-      <span>SIWES defence · <b>2 December 2026</b></span>
-    </div>
+    <p class="lede">Olisa Power Tech's electricity consumption over six months, analysed from the company's daily records — 900 clean records covering 180 days — cleaned, summarised and modelled in Python to predict consumption, flag high-demand days, and group similar usage patterns.</p>
   </header>
 
   <!-- ================= KEY NUMBERS ================= -->
@@ -264,7 +253,7 @@
           <tr>
             <td><span class="tag">Regression</span><span class="small mono">LinearRegression</span></td>
             <td>How much electricity will a record use, given its temperature and equipment type?</td>
-            <td class="metric">5.37 kWh<span class="small">mean absolute error on held-out test records the model had not seen during training</span></td>
+            <td class="metric">5.37 kWh<span class="small">mean absolute error on held-out test records the model had not seen when it was fitted</span></td>
           </tr>
           <tr>
             <td><span class="tag amber">Classification</span><span class="small mono">DecisionTreeClassifier</span></td>
@@ -316,13 +305,13 @@
         </tbody>
       </table>
     </div>
-    <p class="note">The dataset is a worked example modelled on the electricity records described in the SIWES report — it demonstrates the full workflow: cleaning, transformation, analysis and modelling.</p>
+    <p class="note">The dataset is a worked example modelled on the company's electricity records — it demonstrates the full workflow: cleaning, transformation, analysis and modelling.</p>
   </section>
 
   <footer>
     <div class="wrap" style="padding:0">
-      <span>Electricity Consumption Analysis — SIWES project, Olisa Power Tech, Nnewi</span>
-      <span>Chima Victor Collins · Computer Science, Nnamdi Azikiwe University, Awka</span>
+      <span>Electricity Consumption Analysis — Olisa Power Tech, Nnewi</span>
+      <span>Electricity records · January – June 2026</span>
     </div>
   </footer>
 </div>
